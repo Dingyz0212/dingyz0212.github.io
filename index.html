@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Yuzhe Ding (丁宇喆) - Homepage</title>
+
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yuzhe Ding (丁宇喆) is a junior undergraduate student at Westlake University (西湖大学) focusing on AI Agent and MLLM reasoning research, a member of AGI Lab advised by Prof. Chi Zhang, currently a Research Engineer at Xiaomi LLM-Core Team.">
+
+  <meta name="keywords" content="Yuzhe Ding, 丁宇喆, Wuhan University, 武汉大学, LACC Lab, NLP, Social Computing, Social Simulation">
+
+  <link rel="canonical" href="https://dingyz0212.github.io/" />
+
+  <!-- Social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dingyz0212.github.io/">
+  <meta property="og:title" content="Yuzhe Ding (丁宇喆)">
+  <meta property="og:description" content="Phd student at Wuhan University.">
+  <!-- <meta property="og:image" content="https://wzsyyh.github.io/assets/img/dyz.JPG"> -->
+  <meta name="twitter:card" content="summary">
+
+  <!-- <link rel="icon" href="assets/img/favicon.png" type="image/png" /> -->
+
+  <!-- Apply the saved theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css
+    integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin=anonymous>
+  <script src="https://kit.fontawesome.com/a860a211d3.js" crossorigin="anonymous"></script>
+
+  <!-- Theme CSS -->
+  <link rel="stylesheet" href="./assets/css/theme-claude.css">
+
+</head>
+
+<body class="theme-claude">
+
+  <!-- Top Navigation Bar -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="/">Home</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="blog/">Blog</a>
+        <a class="nav-link" href="assets/cv/YuhengYang_CV.pdf" target="_blank">CV</a>
+        <button id="themeToggle" class="theme-toggle" title="Toggle Dark Mode" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+    <!-- Sidebar / Header -->
+    <header class="sidebar">
+      <div class="profile-card">
+        <a class="image avatar"><img src="assets/img/avatar.png" alt="Yuzhe Ding" width="200" height="200" /></a>
+
+        <h1 class="site-name">Yuzhe Ding</h1>
+        <p class="site-name-cn">丁宇喆</p>
+
+        <p class="site-tagline">
+          <span>Phd student, Wuhan University</span>
+        </p>
+
+        <div class="social-icons">
+          <a href="mailto:yuzheding@whu.edu.cn" title="Email" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="https://scholar.google.com/citations?user=xjaablQAAAAJ" title="Google Scholar" aria-label="Google Scholar">
+            <i class="ai ai-google-scholar"></i>
+          </a>
+          <a href="https://github.com/Dingyz0212" title="GitHub" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <nav class="side-nav" aria-label="Sections">
+        <a href="#about-me">About</a>
+        <a href="#education">Education</a>
+        <!-- <a href="#experience">Experience</a> -->
+        <!-- <a href="#projects">Projects</a> -->
+        <a href="#publications">Publications</a>
+        <!-- <a href="#awards">Awards</a> -->
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <section class="content">
+
+      <!-- About Me -->
+      <div class="section" id="about-me">
+        <h3 class="section-title">About Me</h3>
+        <div class="section-body">
+          <p>Hi, my name is Yuzhe Ding (丁宇喆). I am a fourth-year Ph.D. student at the School of Cyber Science and Engineering, Wuhan University, advised by Prof. <a href="https://scholar.google.com/citations?user=2Q-7u3AAAAAJ">Donghong Ji</a> and Prof. <a href="https://scholar.google.com/citations?user=AoMmysMAAAAJ">Fei Li</a>. My research lies at the intersection of natural language processing, multimodal intelligence, and social computing.</p>
+
+          <p>Currently, I focus on understanding human opinions, emotions, and reasoning through stance detection, argument mining, sentiment analysis, multimodal social understanding, and LLM interpretability. Looking forward, I am particularly interested in self-evolving agents, social agents and simulation, and socially embodied intelligence—with the goal of building agents that can continuously learn, reason, adapt, and collaborate in open and dynamic environments.</p>
+
+          <p class="opportunity-note"><strong>Open to collaborations:</strong> I am always interested in potential research collaborations. Please feel free to reach out via <a href="mailto:yangyuheng@westlake.edu.cn">email</a>.</p>
+
+          <div class="cv-row">
+            <a class="btn-cv" href="assets/cv/YuhengYang_CV.pdf" target="_blank"><i class="fa-solid fa-file-arrow-down"></i> Download my CV</a>
+            <span class="cv-updated">Updated: October 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="section" id="education">
+        <h3 class="section-title">Education</h3>
+        <div class="section-body">
+          <div class="exp-list">
+            <div class="experience-item">
+              <img src="assets/img/wuhan.png" alt="Wuhan University" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title">Wuhan University</p>
+                <p class="exp-detail">Bachelor of Information Security</p>
+                <p class="exp-period">2017 – 2021</p>
+              </div>
+            </div>
+            <div class="experience-item">
+              <img src="assets/img/wuhan.png" alt="Wuhan University" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title">Wuhan University</p>
+                <p class="exp-detail">Master of Cyber Science and Engineering</p>
+                <p class="exp-period">2021 – 2023</p>
+              </div>
+            </div>
+              <div class="experience-item">
+              <img src="assets/img/wuhan.png" alt="Wuhan University" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title">Wuhan University</p>
+                <p class="exp-detail">Ph.D. of Cyber Science and Engineering</p>
+                <p class="exp-period">2023 – present</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience -->
+      <!-- <div class="section" id="experience">
+        <h3 class="section-title">Experience</h3>
+        <div class="section-body">
+          <div class="exp-list timeline collapsed" id="expList">
+
+            <div class="experience-item">
+              <img src="assets/img/xiaomi_logo.png" alt="Xiaomi" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title">Xiaomi LLM-Core Team</p>
+                <p class="exp-detail">Research Engineer</p>
+                <p class="exp-period">July 2026 – Present</p>
+              </div>
+            </div>
+
+            <div class="exp-more" id="expMore">
+              <div class="exp-more-inner">
+
+                <div class="experience-item">
+                  <img src="assets/img/uiuc_logo.png" alt="UIUC" class="institution-logo">
+                  <div class="experience-content">
+                    <p class="exp-title">University of Illinois Urbana-Champaign</p>
+                    <p class="exp-detail">Research Intern</p>
+                    <p class="exp-period">November 2025 – July 2026</p>
+                  </div>
+                </div>
+
+                <div class="experience-item">
+                  <img src="assets/img/ucmerced_logo.png" alt="UC Merced" class="institution-logo">
+                  <div class="experience-content">
+                    <p class="exp-title">University of California, Merced</p>
+                    <p class="exp-detail">Research Intern</p>
+                    <p class="exp-period">May 2025 – October 2025</p>
+                  </div>
+                </div>
+
+                <div class="experience-item">
+                  <img src="assets/img/westlake_logo.png" alt="Westlake University" class="institution-logo">
+                  <div class="experience-content">
+                    <p class="exp-title">AGI Lab, Westlake University</p>
+                    <p class="exp-detail">Undergraduate Research Assistant</p>
+                    <p class="exp-period">August 2024 – Present</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <button class="exp-toggle" id="expToggle" type="button" aria-expanded="false" aria-controls="expMore">
+            <span class="exp-toggle-label">Show more</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+        </div>
+      </div> -->
+
+      <!-- Projects -->
+      <!-- <div class="section" id="projects">
+        <h3 class="section-title">Projects</h3>
+        <div class="section-body">
+          <div class="project-grid">
+
+            <div class="project-card featured">
+              <div class="project-head">
+                <a class="project-title" href="https://auto-slides.github.io/">Auto-Slides</a>
+                <a class="star-chip" href="https://github.com/Westlake-AGI-Lab/Auto-Slides" target="_blank" rel="noopener" data-repo="Westlake-AGI-Lab/Auto-Slides" title="GitHub repository" aria-label="Auto-Slides on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+              </div>
+              <p class="project-desc">An interactive multi-agent system for creating and customizing research presentations from academic papers, leveraging cognitive science principles and interactive optimization.</p>
+            </div>
+
+            <div class="project-card">
+              <div class="project-head">
+                <a class="project-title" href="https://wzsyyh.github.io/luka-homepage-template/">Luka Homepage Template</a>
+                <a class="star-chip" href="https://github.com/wzsyyh/luka-homepage-template" target="_blank" rel="noopener" data-repo="wzsyyh/luka-homepage-template" title="GitHub repository" aria-label="Luka Homepage Template on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+              </div>
+              <p class="project-desc">A warm, minimal, responsive academic homepage template — the template behind this site.</p>
+            </div>
+
+            <div class="project-card">
+              <div class="project-head">
+                <a class="project-title" href="https://wzsyyh.github.io/SpeaKoach/">SpeaKoach</a>
+                <a class="star-chip" href="https://github.com/wzsyyh/SpeaKoach" target="_blank" rel="noopener" data-repo="wzsyyh/SpeaKoach" title="GitHub repository" aria-label="SpeaKoach on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+              </div>
+              <p class="project-desc">A private speaking coach that actually listens: it talks back in character, scores every phoneme, and highlights the sounds that gave you away.</p>
+            </div>
+
+          </div>
+        </div>
+      </div> -->
+
+      <!-- Publications -->
+      <div class="section" id="publications">
+        <h3 class="section-title">Publications</h3>
+        <div class="section-body">
+          <div class="publications">
+            <ol class="bibliography">
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">MMDS-Bench: Benchmarking Multimodal Large Language Models on Dynamic Stance in Social Media Interactions</div>
+                  <div class="author">Yuzhe Ding, Kang He, Li Zheng, Shengwu Zheng, Teng Shi, Fei Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge">EMNLP 2026 Oral</span>
+                    <a href="https://aclanthology.org/2026.emnlp-main.1165/"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/whu-yzding/MMDS-Bench"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">Zero-Shot Conversational Stance Detection: Dataset and Approaches</div>
+                  <div class="author"><strong>Yuzhe Ding</strong>, Kang He, Bobo Li, Li Zheng, Haijun He, Fei Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge">ACL 2025</span>
+                    <a href="https://aclanthology.org/2025.findings-acl.168/"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/whu-yzding/ZS-CSD"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">Towards Continual Stance Detection via Dual Prototype Aware Mixture of Experts Network</div>
+                  <div class="author"><strong>Yuzhe Ding</strong>, Yuxiang Peng, Kang He, Li Zheng, Bobo Li, Chong Teng, Fei Li, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge">Information Processing & Management 2026</span>
+                    <a href="10.1016/j.ipm.2026.105103"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/whu-yzding/ConStance"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">ReCite: Agentic Reasoning for Faithful Citation</div>
+                  <div class="author">Yuyang Huang, Bobo Li, Jiajia Song, <strong>Yuzhe Ding</strong>, Chong Teng, Fei Li, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge">EMNLP 2026</span>
+                    <a href="https://aclanthology.org/2026.findings-emnlp.1477/"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/Hyy279/ReCite"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">Dynamic Emotion and Personality Profiling for Multimodal Deception Detection</div>
+                  <div class="author">Li Zheng, Yanyi Luo, Hao Fei, <strong>Yuzhe Ding</strong>, Yujie Huang, Fei Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href="https://aclanthology.org/2026.acl-long.181/"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href=""><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">Uncertainty-Calibrated Elastic Alignment for Multimodal Sentiment Analysis with Missing Modalities</div>
+                  <div class="author">Kang He, <strong>Yuzhe Ding</strong>, Rao Fu, Yukang Feng, Kaipeng Zhang, Yiming Liu, Fei Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href="https://aclanthology.org/2026.findings-acl.260/"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href=""><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">Enhance-then-Balance Modality Collaboration for Robust Multimodal Sentiment Analysis</div>
+                  <div class="author">Kang He, <strong>Yuzhe Ding</strong>, Xinrong Wang, Fei Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href="https://openaccess.thecvf.com/content/CVPR2026/html/He_Enhance-then-Balance_Modality_Collaboration_for_Robust_Multimodal_Sentiment_Analysis_CVPR_2026_paper.html"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/kangverse/EBMC"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">Event Extraction in Large Language Model: A Holistic Survey of Method, Modality, and Future</div>
+                  <div class="author">Bobo Li, Xudong Han, Jiang Liu, <strong>Yuzhe Ding</strong>, Liqiang Jing, Zhaoqi Zhang, Jinheng Li, Xinya Du, Fei Li, Meishan Zhang, Min Zhang, Aixin Sun, Philip S. Yu, Hao Fei</div>
+                  <div class="links">
+                    <span class="venue-badge">Arxiv 2025</span>
+                    <a href="https://arxiv.org/pdf/2512.19537"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/unikcc/AwesomeEventExtraction"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title"></div>
+                  <div class="author"></div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href=""><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href=""><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">Improving Emotion and Intent Understanding in Multimodal Conversations with Progressive Interaction</div>
+                  <div class="author">Li Zheng, Tengyue Song, <strong>Yuzhe Ding</strong>, Xiaorui Wu, Fei Li, Dongdong Xie, Jinbo Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href="https://ieeexplore.ieee.org/abstract/document/11300961"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://anonymous.4open.science/r/MEI-Pro"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">PaSE: Prototype-aligned Calibration and Shapley-based Equilibrium for Multimodal Sentiment Analysis</div>
+                  <div class="author">Kang He, Boyu Chen, <strong>Yuzhe Ding</strong>, Fei Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/40355"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href=""><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">DALR: Dual-level Alignment Learning for Multimodal Sentence Representation Learning</div>
+                  <div class="author">Kang He, <strong>Yuzhe Ding</strong>, Haining Wang, Fei Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href="https://aclanthology.org/2025.findings-acl.183/"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/kangverse/DALR"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>              
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">Harnessing Dimensional Contrast and Information Compensation for Sentence Embedding Enhancement</div>
+                  <div class="author">Kang He, <strong>Yuzhe Ding</strong>, Bobo Li, Haining Wang, Fei Li, Chong Teng, Donghong Ji</div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href="https://ieeexplore.ieee.org/abstract/document/10887581"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/Hekang001/MSSE"><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="pub-content">
+                  <div class="title"></div>
+                  <div class="author"></div>
+                  <div class="links">
+                    <span class="venue-badge"></span>
+                    <a href=""><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href=""><i class="fa-solid fa-code"></i>Code</a>
+                    <!-- <a href="https://ulab-uiuc.github.io/KnowledgeExtraction/"><i class="fa-solid fa-globe"></i>Project</a> -->
+                  </div>
+                </div>
+              </li>              
+
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Awards -->
+      <!-- <div class="section" id="awards">
+        <h3 class="section-title">Awards</h3>
+        <div class="section-body">
+          <div class="awards-grid">
+            <div class="award-item">
+              <span class="award-icon">🏅</span>
+              <div class="award-text"><strong><a href="https://icpc.global/">ICPC</a>: EC-Final Silver Medal, Regional Gold Medal</strong></div>
+            </div>
+            <div class="award-item">
+              <span class="award-icon">🏅</span>
+              <div class="award-text"><strong><a href="https://ccpc.io/">CCPC</a>: Regional Gold Medal</strong></div>
+            </div>
+            <div class="award-item">
+              <span class="award-icon">🥇</span>
+              <div class="award-text"><strong><a href="https://www.noi.cn/">NOIP</a>: First Prize (Zhejiang 2023)</strong></div>
+            </div>
+            <div class="award-item">
+              <span class="award-icon">🎤</span>
+              <div class="award-text"><strong>Top 10 Singer in 2024 @Westlake University</strong></div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+    </section>
+
+    <!-- <footer class="site-footer">
+      <p>
+        &copy; 2026 Yuzhe Ding. All rights reserved.
+        <br>
+        <span class="template-credit"><a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a> by <a href="https://wzsyyh.github.io/">Yuzhe Ding</a></span>
+      </p>
+    </footer> -->
+  </div>
+
+  <script src="./assets/js/scale.fix.js"></script>
+  <script src="./assets/js/theme.js"></script>
+  <script>
+    (function() {
+      // Intersection Observer for fade-in animations
+      const sections = document.querySelectorAll('.section');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+
+        sections.forEach(function(el) {
+          observer.observe(el);
+        });
+      } else {
+        sections.forEach(function(el) {
+          el.classList.add('visible');
+        });
+      }
+
+      // Experience: only the latest entry is shown until expanded
+      const expList = document.getElementById('expList');
+      const expToggle = document.getElementById('expToggle');
+      const expLabel = expToggle.querySelector('.exp-toggle-label');
+      const expHiddenCount = expList.querySelectorAll('.exp-more .experience-item').length;
+
+      function setExpanded(expanded) {
+        expList.classList.toggle('collapsed', !expanded);
+        expToggle.setAttribute('aria-expanded', expanded);
+        expLabel.textContent = expanded ? 'Show less' : 'Show ' + expHiddenCount + ' more';
+      }
+
+      setExpanded(false);
+      expToggle.addEventListener('click', () => {
+        setExpanded(expList.classList.contains('collapsed'));
+      });
+
+      // Sidebar nav: highlight the section currently being read
+      const navLinks = Array.from(document.querySelectorAll('.side-nav a'));
+      const navTargets = navLinks.map((a) => document.querySelector(a.getAttribute('href')));
+      let ticking = false;
+
+      function updateActiveNav() {
+        ticking = false;
+        let current = 0;
+        navTargets.forEach((el, i) => {
+          if (el.getBoundingClientRect().top <= 140) current = i;
+        });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+          current = navTargets.length - 1;
+        }
+        navLinks.forEach((a, i) => a.classList.toggle('active', i === current));
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateActiveNav);
+        }
+      }, { passive: true });
+      updateActiveNav();
+
+      // GitHub star counts; the chip stays a plain GitHub link if the lookup fails
+      document.querySelectorAll('.star-chip[data-repo]').forEach((chip) => {
+        const key = 'stars:' + chip.dataset.repo;
+
+        function show(value) {
+          chip.querySelector('.star-num').textContent = value;
+          chip.querySelector('.star-count').hidden = false;
+        }
+
+        let cached = null;
+        try { cached = sessionStorage.getItem(key); } catch (e) {}
+        if (cached) {
+          show(cached);
+          return;
+        }
+
+        fetch('https://img.shields.io/github/stars/' + chip.dataset.repo + '.json')
+          .then((res) => res.ok ? res.json() : Promise.reject())
+          .then((data) => {
+            if (!/^[\d.]+k?$/i.test(data.value)) return;
+            show(data.value);
+            try { sessionStorage.setItem(key, data.value); } catch (e) {}
+          })
+          .catch(() => {});
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
